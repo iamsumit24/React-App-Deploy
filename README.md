@@ -49,7 +49,7 @@ systemctl status nginx
 Navigate to a temporary directory and **clone the repository**:  
 
 ```sh
-git clone https://github.com/pravinmishraaws/my-react-app.git
+git clone https://github.com/iamsumit24/React-App-Deploy.git
 cd my-react-app
 ```
 
@@ -58,7 +58,7 @@ cd my-react-app
 Navigate to your React app’s source folder:
 
 ```sh
-cd my-react-app/src
+cd React-App-Deploy/src
 ```
 
 Open the App.js file in a text editor:
@@ -72,10 +72,10 @@ Modify the content
 
 ```sh
 <h2>Deployed by: <strong>Your Full Name</strong></h2>
-<p>Date: <strong>DD/MM/YYYY</strong></p>
+
 ```
 
-Update your details like: Your Full Name & Date
+Update your details like: Your Full Name 
 
 ---
 
